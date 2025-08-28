@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginAppV2025.Pages.EsqueciSenha"
+             Title="EsqueciSenha"
+             BackgroundColor="#FEBD59"
+             NavigationPage.HasNavigationBar="False">
+    <VerticalStackLayout Margin="15"
+                 Padding="15"
+                 Spacing="5"
+                 HorizontalOptions="FillAndExpand"
+                 VerticalOptions="CenterAndExpand">
+
+        <Label Text="Esqueci minha senha"
+       TextColor="White"
+       VerticalOptions="Center"
+       HorizontalOptions="Center"
+       FontSize="Title"/>
+
+        <Label x:Name="lblSenha"
+       FontSize="Subtitle"
+       Text="Senha"
+       TextColor="White"/>
+
+        <Entry Placeholder="Digite sua Nova Senha"
+       x:Name="txtSenha"
+       Text="{Binding Senha}"
+       IsPassword="True"/>
+
+        <Label x:Name="lblSenhaNovamente"
+        FontSize="Subtitle"
+        Text="SenhaNovamente"
+        TextColor="White"/>
+
+        <Entry Placeholder="Digite sua Nova Senha Novamente"
+        x:Name="txtSenhaNovamente"
+        Text="{Binding SenhaNovamente}"
+        IsPassword="True"/>
+
+        <Button Text="Confirmar"
+        TextColor="#FEBD59"
+        WidthRequest="250"
+        x:Name="btnConfirmar"
+        Clicked="btnConfirmar_Clicked"
+        BackgroundColor="#E60211"/>
+
+        <Button Text="Voltar"
+        TextColor="#FEBD59"
+        WidthRequest="250"
+        x:Name="btnVoltar"
+        Clicked="btnVoltar_Clicked"
+        BackgroundColor="#E60211"/>
+
+    </VerticalStackLayout>
+</ContentPage>

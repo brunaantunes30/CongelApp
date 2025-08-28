@@ -1,0 +1,34 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:LoginAppV2025"
+             xmlns:pages="clr-namespace:LoginAppV2025.Pages"
+             x:Class="LoginAppV2025.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <Color x:Key="TitleColor">#FFFFFF</Color>
+            <Color x:Key="BackgroundColor">#FFFFFF</Color>
+            <!-- Cor personalizada do título -->
+            <Style TargetType="ShellContent" x:Key="TitleStyle">
+                <Setter Property="Shell.TitleColor" Value="{StaticResource TitleColor}" />
+                <Setter Property="Shell.BackgroundColor" Value="{StaticResource BackgroundColor}" />
+            </Style>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+
+    <Application.MainPage>
+        <Shell>
+            <TabBar x:Name="PhoneTabs">
+                <Tab Title="Home" Icon="cart.png">
+                    <ShellContent ContentTemplate = "{DataTemplate pages:HomePage}" Style="{StaticResource TitleStyle}"/>
+                </Tab>
+                <Tab Title="Setting"  Icon="logousuario.jpg">
+                    <ShellContent ContentTemplate = "{DataTemplate pages:Perfil}" Style="{StaticResource TitleStyle}"/>
+            </TabBar>
+        </Shell>
+    </Application.MainPage>
+</Application>

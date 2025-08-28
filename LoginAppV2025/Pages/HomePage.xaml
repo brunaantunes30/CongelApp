@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginAppV2025.Pages.HomePage"
+             Title="HomePage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="10">
+
+            <HorizontalStackLayout Spacing="10" Margin="5" >
+                <Label Text="Pães e Salgados" FontSize="8" TextColor="#FEBD59"/>
+                <Label Text="Hambúrguer" FontSize="8" TextColor="#FEBD59"/>
+                <Label Text="Refeições Prontas" FontSize="8" TextColor="#FEBD59"/>
+                <Label Text="Massas" FontSize="8" TextColor="#FEBD59"/>
+                <Label Text="Batatas e Nuggets" FontSize="8" TextColor="#FEBD59"/>
+                <Label Text="Sobremesas" FontSize="8" TextColor="#FEBD59"/>
+            </HorizontalStackLayout>
+
+            <Grid ColumnSpacing="10" RowSpacing="10" Margin="20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Frame Grid.Row="0" Grid.Column="0" CornerRadius="5" Padding="5" BackgroundColor="White" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="nuggets.webp" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Nuggets de Frango Queijo Sadia 300g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 10,50" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="0" Grid.Column="1" CornerRadius="5" Padding="5" BackgroundColor="White" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="batata.png" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Batata Mccain Airfryer Extra Crocante 600g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 22,50" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="0" CornerRadius="5" Padding="5" BackgroundColor="White" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="hamburguer.webp" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Hambúrguer Bovino Sadia Tradicional 672g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 21,80" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="1" Grid.Column="1" CornerRadius="5" Padding="5" BackgroundColor="Transparent" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="pizza.webp" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Pizza Congelada Sadia Frango com Catupiry 460g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 20,00" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="2" Grid.Column="0" CornerRadius="5" Padding="5" BackgroundColor="White" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="strogonoff.webp" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Prato Pronto Congelado Sadia Strogonoff de Frango 500g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 25,80" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="2" Grid.Column="1" CornerRadius="5" Padding="5" BackgroundColor="Transparent" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="almondega.webp" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Almôndega Congelada Sadia Carne Bovina 500g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 30,50" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="3" Grid.Column="0" CornerRadius="5" Padding="5" BackgroundColor="White" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="torta.webp" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Torta Holandesa Sadia 470g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 43,00" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame Grid.Row="3" Grid.Column="1" CornerRadius="5" Padding="5" BackgroundColor="Transparent" BorderColor="Transparent">
+                    <VerticalStackLayout>
+                        <Image Source="pao.png" HeightRequest="80" Aspect="AspectFill" />
+                        <Label Text="Pão de Queijo Congelado Forno de Minas Tradicional 400g" FontSize="12" FontAttributes="Bold" TextColor="#FEBD59"/>
+                        <Label Text="R$ 20,00" FontSize="10" FontAttributes="Italic" TextColor="#FEBD59"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
